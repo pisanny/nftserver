@@ -1,0 +1,16 @@
+[Unit]
+Description=nftables firewall management server
+Documentation=https://github.com/vladimir/nftserver
+Wants=network-online.target
+After=network-online.target nftables.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/nftserver
+WorkingDirectory=/etc/nftserver
+Environment=CONFIG_FILE=/etc/nftserver/config.json
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

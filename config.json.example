@@ -1,0 +1,28 @@
+{
+	"server": {
+		"host": "",
+		"port": 8080
+	},
+	"database": "/var/lib/nftserver/rules.db",
+	"api_token": "changeme",
+	"nodes": [
+		{
+			"name": "node1",
+			"host": "http://192.168.1.10:8080",
+			"api_token": "changeme"
+		},
+		{
+			"name": "node2",
+			"host": "http://192.168.1.11:8080",
+			"api_token": "changeme"
+		}
+	],
+	"table_name": "nftserver",
+	"chain_name": "forward",
+	"log": {
+		"log_file": "/var/log/nftserver/audit.log",
+		"log_max_size": 10485760,
+		"log_max_age": 30,
+		"log_max_backups": 7
+	}
+}
